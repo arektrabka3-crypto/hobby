@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Moja pasja - Counter Strike</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Roboto',sans-serif;
+margin:0;
+background:#111;
+color:white;
+}
+
+header{
+background:black;
+text-align:center;
+padding:20px;
+}
+
+header img{
+width:120px;
+}
+
+nav{
+background:#222;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:orange;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:white;
+}
+
+section{
+padding:40px;
+max-width:1100px;
+margin:auto;
+}
+
+.box{
+background:#1c1c1c;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.gallery img{
+width:220px;
+border-radius:10px;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* wersja do druku */
+
+@media print{
+
+nav{
+display:none;
+}
+
+body{
+background:white;
+color:black;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/csgo/images/csgo_react/social/cs2.jpg">
+
+<h1>Moja Pasja – Counter Strike</h1>
+
+<p>Projekt o moim hobby</p>
+
+</header>
+
+<nav>
+
+<a href="#glowna">Strona Główna</a>
+<a href="#historia">Historia</a>
+<a href="#galeria">Galeria</a>
+<a href="#kontakt">Kontakt</a>
+
+</nav>
+
+<section id="glowna">
+
+<div class="box">
+
+<h2>O grze</h2>
+
+<p>
+Counter Strike to popularna gra FPS, w której walczą dwie drużyny:
+terroryści oraz antyterroryści. Celem gry jest wykonanie zadania
+lub wyeliminowanie przeciwników.
+</p>
+
+</div>
+
+<!--<div class="box">
+
+<h2>Film o grze</h2>
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/c80dVYcL69E"
+title="YouTube video"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+
+</div>
+
+</section>
+-->
+
+
+<section id="historia">
+
+<div class="box">
+
+<h2>Najsłynniejszy polski gracz</h2>
+
+<p>
+Najbardziej znanym polskim graczem Counter-Strike jest Jarosław
+„pashaBiceps” Jarząbkowski. Grał w drużynie Virtus.pro i wraz z nią
+wygrał wiele turniejów. Największym sukcesem było zwycięstwo w
+turnieju EMS One Katowice 2014. Dzięki swojej charyzmie i
+charakterystycznej sylwetce stał się jedną z ikon polskiego e-sportu.
+</p>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galeria</h2>
+
+<div class="gallery">
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/csgo/images/csgo_react/social/cs2.jpg">
+<img src="https://cdn.cloudflare.steamstatic.com/apps/csgo/images/csgo_react/social/csgo.jpg">
+<img src="https://img.redbull.com/images/c_crop,x_0,y_0,h_1080,w_1920/c_fill,w_1200,h_675/q_auto,f_auto/redbullcom/2017/03/06/1331848996853_2/pasha-biceps">
+
+</div>
+
+</section>
+
+<section id="kontakt">
+
+<div class="box">
+
+<h2>Kontakt</h2>
+
+<form>
+
+<label>Imię i nazwisko</label><br>
+<input type="text"><br><br>
+
+<label>Email</label><br>
+<input type="email"><br><br>
+
+<label>Wiadomość</label><br>
+<textarea rows="5"></textarea><br><br>
+
+<input type="submit" value="Wyślij">
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Autor: Arkadiusz Trąbka</p>
+<p>Zespół Szkół Energetycznych w Krakowie</p>
+
+</footer>
+
+</body>
+</html>
